@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G Prime Bebidas</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- PARTÍCULAS DE FUNDO -->
+  <div class="particles" id="particles"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-g">G</span><span class="logo-prime"> PRIME</span>
+        <span class="logo-bebidas">Bebidas</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link">Início</a></li>
+        <li><a href="#categorias" class="nav-link">Produtos</a></li>
+        <li><a href="#destaques" class="nav-link">Destaques</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+      <a href="https://wa.me/558699283614" target="_blank" class="nav-cta">
+        <i class="fab fa-whatsapp"></i> Peça Agora
+      </a>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i> Qualidade Premium
+      </div>
+      <h1 class="hero-title">
+        Bem-vindo ao<br />
+        <span class="gold-text">G Prime</span><br />
+        <span class="hero-sub">Bebidas</span>
+      </h1>
+      <p class="hero-desc">
+        As melhores bebidas com qualidade premium, preços imbatíveis<br />e entrega rápida na sua porta.
+      </p>
+      <div class="hero-buttons">
+        <a href="#categorias" class="btn-primary">
+          <i class="fas fa-wine-bottle"></i> Ver Produtos
+        </a>
+        <a href="#contato" class="btn-outline">
+          <i class="fas fa-truck"></i> Delivery
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Produtos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">10k+</span>
+          <span class="stat-label">Clientes</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5★</span>
+          <span class="stat-label">Avaliação</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-circle-outer">
+        <div class="hero-circle-inner">
+          <div class="bottle-showcase">
+            <div class="bottle b1"><i class="fas fa-wine-bottle"></i></div>
+            <div class="bottle b2"><i class="fas fa-beer"></i></div>
+            <div class="bottle b3"><i class="fas fa-wine-glass-alt"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="floating-badge fb1">
+        <i class="fas fa-shipping-fast"></i>
+        <span>Delivery Rápido</span>
+      </div>
+      <div class="floating-badge fb2">
+        <i class="fas fa-medal"></i>
+        <span>Premium</span>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Role para baixo</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- BANNER STRIP -->
+  <div class="strip">
+    <div class="strip-inner">
+      <span><i class="fas fa-star"></i> Cervejas Artesanais</span>
+      <span><i class="fas fa-star"></i> Vinhos Finos</span>
+      <span><i class="fas fa-star"></i> Destilados Premium</span>
+      <span><i class="fas fa-star"></i> Delivery Grátis acima de R$150</span>
+      <span><i class="fas fa-star"></i> Refrigerados 24h</span>
+      <span><i class="fas fa-star"></i> Whisky Importado</span>
+      <span><i class="fas fa-star"></i> Promoções Semanais</span>
+      <span><i class="fas fa-star"></i> Cervejas Artesanais</span>
+      <span><i class="fas fa-star"></i> Vinhos Finos</span>
+      <span><i class="fas fa-star"></i> Destilados Premium</span>
+      <span><i class="fas fa-star"></i> Delivery Grátis acima de R$150</span>
+      <span><i class="fas fa-star"></i> Refrigerados 24h</span>
+    </div>
+  </div>
+
+  <!-- CATEGORIAS -->
+  <section class="categorias" id="categorias">
+    <div class="section-header">
+      <span class="section-tag">Nosso Cardápio</span>
+      <h2 class="section-title">Categorias de <span class="gold-text">Bebidas</span></h2>
+      <p class="section-desc">Explore nossa seleção cuidadosamente escolhida para cada momento especial</p>
+    </div>
+    <div class="cards-grid">
+      <div class="cat-card" data-category="cervejas">
+        <div class="cat-icon-wrap">
+          <i class="fas fa-beer"></i>
+        </div>
+        <div class="cat-glow"></div>
+        <h3>Cervejas</h3>
+        <p>Nacionais, importadas e artesanais geladas na temperatura certa</p>
+        <div class="cat-tags">
+          <span>Lager</span><span>IPA</span><span>Pilsen</span>
+        </div>
+        <a href="#contato" class="cat-btn">Ver mais <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="cat-card featured" data-category="destilados">
+        <div class="cat-badge">Popular</div>
+        <div class="cat-icon-wrap">
+          <i class="fas fa-wine-bottle"></i>
+        </div>
+        <div class="cat-glow"></div>
+        <h3>Destilados</h3>
+        <p>Whisky, vodka, gin, rum e muito mais das melhores marcas do mundo</p>
+        <div class="cat-tags">
+          <span>Whisky</span><span>Gin</span><span>Vodka</span>
+        </div>
+        <a href="#contato" class="cat-btn">Ver mais <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="cat-card" data-category="vinhos">
+        <div class="cat-icon-wrap">
+          <i class="fas fa-wine-glass-alt"></i>
+        </div>
+        <div class="cat-glow"></div>
+        <h3>Vinhos</h3>
+        <p>Tintos, brancos e rosés selecionados dos melhores rótulos nacionais e importados</p>
+        <div class="cat-tags">
+          <span>Tinto</span><span>Branco</span><span>Rosé</span>
+        </div>
+        <a href="#contato" class="cat-btn">Ver mais <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="cat-card" data-category="espumantes">
+        <div class="cat-icon-wrap">
+          <i class="fas fa-champagne-glasses"></i>
+        </div>
+        <div class="cat-glow"></div>
+        <h3>Espumantes</h3>
+        <p>Champagnes e espumantes para celebrar com estilo e sofisticação</p>
+        <div class="cat-tags">
+          <span>Brut</span><span>Demi-Sec</span><span>Prosecco</span>
+        </div>
+        <a href="#contato" class="cat-btn">Ver mais <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="cat-card" data-category="nao-alcoolicos">
+        <div class="cat-icon-wrap">
+          <i class="fas fa-glass-water"></i>
+        </div>
+        <div class="cat-glow"></div>
+        <h3>Não Alcoólicos</h3>
+        <p>Refrigerantes, sucos, energéticos e águas para todos os gostos</p>
+        <div class="cat-tags">
+          <span>Energético</span><span>Suco</span><span>Água</span>
+        </div>
+        <a href="#contato" class="cat-btn">Ver mais <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="cat-card" data-category="combos">
+        <div class="cat-icon-wrap">
+          <i class="fas fa-boxes-stacked"></i>
+        </div>
+        <div class="cat-glow"></div>
+        <h3>Combos</h3>
+        <p>Monte seu kit especial com os melhores produtos e preços exclusivos</p>
+        <div class="cat-tags">
+          <span>Festa</span><span>Churrasco</span><span>Especial</span>
+        </div>
+        <a href="#contato" class="cat-btn">Ver mais <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO / TABELA DE PREÇOS -->
+  <section class="cardapio" id="destaques">
+    <div class="cardapio-bg"></div>
+    <div class="section-header light">
+      <span class="section-tag gold">Tabela de Preços</span>
+      <h2 class="section-title white">Nosso <span class="gold-text">Cardápio</span></h2>
+      <p class="section-desc light-desc">Preços diretos, sem surpresas. Tudo sempre gelado e fresquinho!</p>
+    </div>
+
+    <div class="cardapio-tabs" role="tablist">
+      <button class="tab-btn active" data-tab="cervejas" role="tab">🍺 Cervejas</button>
+      <button class="tab-btn" data-tab="refri" role="tab">🥤 Refri & Energético</button>
+      <button class="tab-btn" data-tab="destilados" role="tab">🥃 Destilados & Gin</button>
+      <button class="tab-btn" data-tab="copoes" role="tab">🍹 Copões</button>
+      <button class="tab-btn" data-tab="snacks" role="tab">🍟 Snacks</button>
+      <button class="tab-btn" data-tab="outros" role="tab">📦 Outros</button>
+    </div>
+
+    <div class="tab-content active" id="tab-cervejas"><div class="produto-grid"></div></div>
+    <div class="tab-content" id="tab-refri"><div class="produto-grid"></div></div>
+    <div class="tab-content" id="tab-destilados"><div class="produto-grid"></div></div>
+    <div class="tab-content" id="tab-copoes"><div class="produto-grid"></div></div>
+    <div class="tab-content" id="tab-snacks"><div class="produto-grid"></div></div>
+    <div class="tab-content" id="tab-outros"><div class="produto-grid"></div></div>
+
+  </section>
+
+  <!-- POR QUE ESCOLHER -->
+  <section class="features">
+    <div class="section-header">
+      <span class="section-tag">Diferenciais</span>
+      <h2 class="section-title">Por que escolher a <span class="gold-text">G Prime?</span></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-shipping-fast"></i>
+        </div>
+        <h3>Delivery Ultrarrápido</h3>
+        <p>Entrega em até 45 minutos para sua casa, gelado do jeito que você gosta</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-thermometer-half"></i>
+        </div>
+        <h3>Sempre Gelado</h3>
+        <p>Câmeras frigoríficas de última geração garantem a temperatura ideal 24h</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-medal"></i>
+        </div>
+        <h3>Qualidade Premium</h3>
+        <p>Seleção rigorosa dos melhores produtos nacionais e importados do mercado</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-tags"></i>
+        </div>
+        <h3>Preço Justo</h3>
+        <p>Promoções semanais e preços competitivos sem abrir mão da qualidade</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-clock"></i>
+        </div>
+        <h3>Horário Estendido</h3>
+        <p>Funcionamos todos os dias até tarde para atender você em qualquer momento</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3>Atendimento VIP</h3>
+        <p>Nossa equipe está sempre pronta para ajudar você a escolher a bebida perfeita</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-visual">
+      <div class="sobre-circle">
+        <div class="sobre-inner">
+          <i class="fas fa-store"></i>
+          <span>Desde 2022</span>
+        </div>
+      </div>
+      <div class="sobre-tag st1"><i class="fas fa-award"></i> Qualidade</div>
+      <div class="sobre-tag st2"><i class="fas fa-heart"></i> Clientes Felizes</div>
+    </div>
+    <div class="sobre-content">
+      <span class="section-tag">Nossa História</span>
+      <h2 class="section-title">A <span class="gold-text">G Prime Bebidas</span></h2>
+      <p>Somos um depósito de bebidas premium comprometido em oferecer a melhor experiência para nossos clientes. Em apenas 3 anos no mercado, nos consolidamos como referência em qualidade, variedade e atendimento excepcional.</p>
+      <p>Nossa missão é simples: entregar prazer em cada gole. Por isso, curadamos nossa seleção com carinho, mantemos tudo sempre gelado e garantimos que sua bebida favorita esteja sempre disponível.</p>
+      <div class="sobre-nums">
+        <div class="sobre-num">
+          <span class="num">3+</span>
+          <span class="num-label">Anos de experiência</span>
+        </div>
+        <div class="sobre-num">
+          <span class="num">500+</span>
+          <span class="num-label">Produtos em estoque</span>
+        </div>
+        <div class="sobre-num">
+          <span class="num">10k+</span>
+          <span class="num-label">Clientes satisfeitos</span>
+        </div>
+      </div>
+      <a href="#contato" class="btn-primary">
+        <i class="fas fa-phone"></i> Fale Conosco
+      </a>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos">
+    <div class="section-header">
+      <span class="section-tag">Avaliações</span>
+      <h2 class="section-title">O que nossos <span class="gold-text">clientes dizem</span></h2>
+    </div>
+    <div class="depo-grid">
+      <div class="depo-card">
+        <div class="depo-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p>"Melhor depósito da região! Entrega super rápida, produtos gelados e preço justo. Nunca saio decepcionado!"</p>
+        <div class="depo-author">
+          <div class="depo-avatar">R</div>
+          <div>
+            <strong>Ricardo M.</strong>
+            <span>Cliente há 3 anos</span>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card featured">
+        <div class="depo-quote"><i class="fas fa-quote-left"></i></div>
+        <div class="depo-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p>"Variedade incrível de produtos! Sempre que preciso organizar uma festa, o G Prime é minha primeira opção. Atendimento impecável!"</p>
+        <div class="depo-author">
+          <div class="depo-avatar">A</div>
+          <div>
+            <strong>Amanda S.</strong>
+            <span>Cliente fiel</span>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p>"Whisky importado a preço ótimo! Sempre encontro o que procuro aqui, e quando não tem, eles buscam pra mim. Recomendo muito!"</p>
+        <div class="depo-author">
+          <div class="depo-avatar">C</div>
+          <div>
+            <strong>Carlos F.</strong>
+            <span>Sommelier amador</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / CTA -->
+  <section class="contato" id="contato">
+    <div class="contato-bg"></div>
+    <div class="contato-container">
+      <div class="contato-info">
+        <span class="section-tag gold">Fale Conosco</span>
+        <h2 class="section-title white">Pronto para <span class="gold-text">pedir?</span></h2>
+        <p class="contato-desc">Entre em contato e faça seu pedido agora mesmo. Atendemos pelo WhatsApp, telefone ou venha nos visitar!</p>
+
+        <div class="contato-items">
+          <div class="contato-item">
+            <div class="ci-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="ci-text">
+              <span>WhatsApp</span>
+              <a href="https://wa.me/558699283614" target="_blank">(86) 99928-3614</a>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div class="ci-text">
+              <span>Telefone</span>
+              <a href="tel:+558699283614">(86) 99928-3614</a>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ci-text">
+              <span>Endereço</span>
+              <strong>Av. Dois, 3736 - Parque Sul, Teresina - PI</strong>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+            <div class="ci-text">
+              <span>Horário</span>
+              <strong>Seg–Sáb: 8h às 23h | Dom: 10h às 22h</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://www.instagram.com/gprimebebidas?igsh=OHU0MXVneDgzenAz&utm_source=qr" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/558699283614" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="contato-form-wrap">
+        <form class="contato-form" id="contactForm">
+          <h3>Envie sua mensagem</h3>
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label for="telefone">Telefone / WhatsApp</label>
+            <input type="tel" id="telefone" placeholder="(11) 99999-9999" required />
+          </div>
+          <div class="form-group">
+            <label for="pedido">O que deseja?</label>
+            <select id="pedido">
+              <option value="">Selecione uma opção</option>
+              <option value="cervejas">Cervejas</option>
+              <option value="destilados">Destilados</option>
+              <option value="vinhos">Vinhos</option>
+              <option value="espumantes">Espumantes</option>
+              <option value="combo">Montar Combo</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="msg">Mensagem</label>
+            <textarea id="msg" placeholder="Descreva seu pedido ou tire suas dúvidas..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <i class="fas fa-paper-plane"></i> Enviar Pedido
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <div class="mapa-section">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.75793596569!2d-42.75625892424657!3d-5.142624652002736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x78e3141fffe4f0d%3A0xfb984e8f8fdd2a22!2sG%20PRIME%20BEBIDAS!5e0!3m2!1spt-BR!2sbr!4v1780361711069!5m2!1spt-BR!2sbr"
+      width="100%" height="380" style="border:0; display:block;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade" title="G Prime Bebidas no Google Maps">
+    </iframe>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-g">G</span><span class="logo-prime"> PRIME</span>
+          <span class="logo-bebidas">Bebidas</span>
+        </div>
+        <p>Qualidade premium, preço justo e entrega rápida. O melhor depósito de bebidas da região.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/gprimebebidas?igsh=OHU0MXVneDgzenAz&utm_source=qr" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/558699283614" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#categorias">Produtos</a></li>
+          <li><a href="#destaques">Promoções</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Categorias</h4>
+        <ul>
+          <li><a href="#categorias">Cervejas</a></li>
+          <li><a href="#categorias">Destilados</a></li>
+          <li><a href="#categorias">Vinhos</a></li>
+          <li><a href="#categorias">Espumantes</a></li>
+          <li><a href="#categorias">Combos</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato Rápido</h4>
+        <p><i class="fab fa-whatsapp"></i> (86) 99928-3614</p>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Dois, 3736 - Parque Sul, Teresina - PI</p>
+        <p><i class="fas fa-clock"></i> Seg–Sáb: 8h às 23h</p>
+        <a href="https://wa.me/558699283614" target="_blank" class="footer-wpp">
+          <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 G Prime Bebidas. Todos os direitos reservados.</p>
+      <p>Beba com moderação. Proibido para menores de 18 anos.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/558699283614" target="_blank" class="wpp-float" id="wppFloat">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wpp-tooltip">Fale conosco!</span>
+  </a>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-icon"><i class="fas fa-check-circle"></i></div>
+      <h3>Pedido Enviado!</h3>
+      <p>Obrigado! Em breve entraremos em contato para confirmar seu pedido.</p>
+      <button class="modal-close" id="modalClose">Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
